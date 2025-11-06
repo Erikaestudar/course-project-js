@@ -142,7 +142,8 @@ form.addEventListener("submit", (event) => {
         if (numbers.length === 0) return 
 
         button.disabled = true
-        textBtn.textContent = "Sorteando..."
+        textBtn.textContent = "Sorteando"
+        imgBtn.classList.add("infinity")
 
         numbers.forEach((randomNumber, index) => {
             setTimeout(() => {
@@ -151,6 +152,7 @@ form.addEventListener("submit", (event) => {
                 if (index === numbers.length - 1) {
                     button.disabled = false
                     textBtn.textContent = "SORTEAR NOVAMENTE"
+                    imgBtn.classList.remove("infinity")
                 }
                 
             }, 2500 * index)

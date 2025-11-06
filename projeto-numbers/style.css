@@ -426,7 +426,24 @@ button {
 
 .random-btn:disabled {
     cursor: not-allowed;
-    opacity: 0.6;
+}
+
+
+/* ANIMAÇÃO DO LOOP INFINITO  */
+.random-btn .infinity .ani-01 {
+    background: url(assets/icons/arrow-loop.svg) no-repeat center;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: relative;
+    animation: rotate 2s linear infinite
+}
+
+.random-btn .infinity .ani-02 {
+    background: url(assets/icons/play.svg) no-repeat center;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    top: 1.2rem;
 }
 
 /* ASIDE */
