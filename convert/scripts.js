@@ -1,19 +1,19 @@
 // Cotação de moedas do dia.
-let USD = 5.63
-let EUR = 6.44
-let GBP = 7.64
+const USD = 5.63
+const EUR = 6.44
+const GBP = 7.64
 
 // Obtendo os elementos do formulário.
-let form = document.querySelector("form")
-let amount = document.getElementById("amount")
-let currency = document.getElementById("currency")
-let footer = document.querySelector("main footer")
-let description = document.getElementById("description")
-let result = document.getElementById("result")
+const form = document.querySelector("form")
+const amount = document.getElementById("amount")
+const currency = document.getElementById("currency")
+const footer = document.querySelector("main footer")
+const description = document.getElementById("description")
+const result = document.getElementById("result")
 
 // Manipulando o input amount para receber somente números.
 amount.addEventListener("input", () => {
-    let hasCharactersRegex = /\D+/g
+    const hasCharactersRegex = /\D+/g
     amount.value = amount.value.replace(hasCharactersRegex, "")
 })
 
